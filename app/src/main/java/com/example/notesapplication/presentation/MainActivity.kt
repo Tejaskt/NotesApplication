@@ -27,12 +27,14 @@ class MainActivity : ComponentActivity() {
                 Surface(
                     color = MaterialTheme.colorScheme.background
                 ) {
+
                     val navController = rememberNavController()
 
                     NavHost(
                         navController = navController,
                         startDestination = Screen.NotesScreen.route
-                    ) {
+                    )
+                    {
 
                         composable(route = Screen.NotesScreen.route) {
                             NotesScreen(navController = navController)
@@ -60,6 +62,8 @@ class MainActivity : ComponentActivity() {
                             )
                         }
                     }
+
+
                 }
 
             }

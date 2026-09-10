@@ -13,7 +13,6 @@ import com.example.notesapplication.ui.theme.Violet
 *   Define Data Class For the Data That will be shown on the note or Fetching from the Api
 * */
 
-
 @Entity
 data class Note(
     @PrimaryKey val id: Int? = null,
